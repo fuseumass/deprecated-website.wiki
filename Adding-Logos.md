@@ -1,4 +1,4 @@
-# Columns columns and more columns
+## Columns columns and more columns
 Adding logos is all about columns. Bootstrap handles responsiveness with the column system.
 
 ## What is the columns system? 
