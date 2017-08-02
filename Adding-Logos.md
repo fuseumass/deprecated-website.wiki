@@ -1,7 +1,7 @@
 ## Columns columns and more columns
 Adding logos is all about columns. Bootstrap handles responsiveness with the column system.
 
-## What is the columns system? 
+## What is the column system? 
 Think of you whole screen as 12 columns! Now let's say you wanted to make logo take the whole screen width, what would you do? Wrap that around a `col-12` div tag! Quite simple right? Just make a column that takes up the whole screen. But now, let's say you wanted your logo to be the size of the full screen width when it's seen on a computer but only half the screen size when it's on mobile. In that case, you would wrap the image around a `col-lg-12 col-sm-6 col-6` div tag.
 
 Let's break that down a bit more. 
